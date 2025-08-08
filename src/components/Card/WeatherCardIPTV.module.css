@@ -1,0 +1,89 @@
+/* src/components/Card/WeatherCardIPTV.module.css
+
+.container {
+    background-color: #cdc4f9;
+    height: 100%;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.card {
+    background: white;
+    border: 5px solid black;
+    border-radius: 10px;
+    box-shadow: none;
+    color: black;
+    display: flex;
+    height: 100%;
+    padding: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.leftSection {
+    flex: 3;
+    border-right: 5px solid black;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.topInfo {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 1rem;
+    font-size: 0.8rem;
+}
+
+.currentWeather {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 1rem;
+}
+
+.temperature {
+    font-weight: bold;
+    font-size: 7rem;
+    margin: 0;
+}
+
+.day {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.weeklyTemps {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.weekDay {
+    border-radius: 10px;
+    padding: 0.75rem;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.spacer {
+    width: 1rem;
+}
+
+.rightSection {
+    flex: 1;
+    padding-left: 1rem;
+    text-align: right;
+    font-size: 0.8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.rightSection p {
+    margin: 0.2rem 0;
+}
+
+.rightSection span {
+    padding-right: 0.5rem;
+} */
